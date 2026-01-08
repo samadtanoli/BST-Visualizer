@@ -1,0 +1,59 @@
+  body {
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: white;
+        text-align: center;
+    }
+
+    h1 {
+        margin: 20px;
+    }
+
+    .controls {
+        margin-bottom: 15px;
+    }
+
+    input {
+        padding: 8px;
+        width: 120px;
+        border-radius: 5px;
+        border: none;
+    }
+
+    button {
+        padding: 8px 15px;
+        border-radius: 5px;
+        border: none;
+        background: #38bdf8;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0ea5e9;
+    }
+
+    svg {
+        width: 100%;
+        height: 500px;
+        background: #020617;
+        border-radius: 10px;
+    }
+
+    .node {
+        fill: #22c55e;
+        stroke: white;
+        stroke-width: 2;
+    }
+
+    .node-text {
+        fill: black;
+        font-weight: bold;
+        text-anchor: middle;
+        dominant-baseline: middle;
+    }
+
+    .line {
+        stroke: white;
+        stroke-width: 2;
+    }
